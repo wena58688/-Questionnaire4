@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Redirect</title>
+</head>
+<body>
+    <script>
+        // declare the variable
+        function getRandomInt(max) {
+            return Math.floor(Math.random() * max);
+        }
+        let targetUrlList = [
+            "https://www.surveycake.com/s/P9yWM", //CS/SE
+            "https://www.surveycake.com/s/RbA8Z", //NCS/SE
+            "https://www.surveycake.com/s/oplv2", //CS/NSE
+            "https://www.surveycake.com/s/eno73"  //NCS/NSE
+        ];
+
+        let ans = getRandomInt(100);
+        // console.log(ans);
+
+        if(ans < 30){
+            location.href = "https://www.surveycake.com/s/P9yWM"; //CS/SE
+        } 
+        else if(ans < 60){
+            location.href = "https://www.surveycake.com/s/RbA8Z"; //NCS/SE
+        }
+        else if(ans < 70){
+            location.href = "https://www.surveycake.com/s/oplv2"; //CS/NSE
+        }
+        else {
+            location.href = "https://www.surveycake.com/s/eno73"; //NCS/NSE
+        }
+    </script>
+</body>
+</html>
